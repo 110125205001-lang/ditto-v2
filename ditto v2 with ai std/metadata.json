@@ -1,0 +1,6 @@
+{
+  "name": "Rapid Interface Creator",
+  "description": "Rapid interface creation tool built with TanStack Start, React, and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
